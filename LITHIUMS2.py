@@ -10,13 +10,14 @@ from selenium.webdriver.common.keys import Keys
 from webdriver_manager.firefox import GeckoDriverManager
 
 LINKS = [
-    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=SPRIBE&lan=es&partnerid=8&token=0P11999329P52332ut2ws46cmqgvxi&balance=0&currency=USD&userid=11938542&isMobile=false",
-    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=SPRIBE&lan=es&partnerid=8&token=0P11999333Px79hm5t7ar6py9nsnxa&balance=0&currency=USD&userid=11938546&isMobile=false",
-    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=SPRIBE&lan=es&partnerid=8&token=0P11999337P93bqi53ei3v0i6p8qae&balance=0&currency=USD&userid=11938550&isMobile=false",
-    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=SPRIBE&lan=es&partnerid=8&token=0P11999344P7fil1i5i8wmqjoejopu&balance=0&currency=USD&userid=11938557&isMobile=false",
-    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=SPRIBE&lan=es&partnerid=8&token=0P11999347Pii55rqciack7v93jj39&balance=0&currency=USD&userid=11938560&isMobile=false",
-    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=SPRIBE&lan=es&partnerid=8&token=0P11999353P08ska86faijpfq87nn6&balance=0&currency=USD&userid=11938566&isMobile=false",
-    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=SPRIBE&lan=es&partnerid=8&token=0P11999363Pk0edubcf3zkghmvuul1&balance=0&currency=USD&userid=11938576&isMobile=false"
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885104P7bkklsg5qncqym7sqym&balance=0&currency=USD&userid=14844948&isMobile=false",
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885116Pg9mbhsrlwkvw63wi6cb&balance=0&currency=USD&userid=14844960&isMobile=false",
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885129P8n3z7ts30hos6tusc5a&balance=0&currency=USD&userid=14844973&isMobile=false",
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885152Pb7feqtjrtg6qpassu73&balance=0&currency=USD&userid=14844996&isMobile=false",
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885170Pqk4ekzfyiou4xwldti9&balance=0&currency=USD&userid=14845014&isMobile=false",
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885186Ppfuuxuh9tl1hpqnmyrs&balance=0&currency=USD&userid=14845030&isMobile=false",
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885203Pd9x664tmlk46a2ujzv7&balance=0&currency=USD&userid=14845047&isMobile=false",
+    "https://casino.virtualsoft.tech/game/play/?gameid=203831&mode=real&provider=undefined&lan=es&partnerid=8&token=0P14885215Phwk0h4zetpxoiamdjvj&balance=0&currency=USD&userid=14845059&isMobile=false"
 ]
 
 PLANTILLA_BASE = "Quieres Ganar Mas de 2 mil en 45 minutoｓ Escribeme al Whatsapp⚡ ✅𝐎𝟗𝟔𝟖𝟖𝟑𝟐𝟑𝟎𝟎✅⚓𝚃𝙴L𝙴𝙶𝚁AM😚✅𝙰𝚅𝙸𝙰𝚃𝙾𝚁𝙿𝙺𝙰✅Sin 𝙿agos adelantadoss⚓⚡⛳⛺➕➗VAR_3"
